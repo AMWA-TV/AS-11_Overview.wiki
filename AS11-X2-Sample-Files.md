@@ -1,9 +1,12 @@
-# AS-11 X2 Example Files
+# AS-11 X2 Work In Progress (WIP) Example Files
+
+:warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of one particular revision of the Work In Progress AS-11 X2 Specification** :warning:
 
 Example files for [AMWA AS-11 X2](http://amwa.tv/projects/AS-11-X2.shtml) are available for [download here](https://myshare.box.com/as11x2examples).
 
 Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X1, AS-11 X3 or AS-11 X4.
 
+***
 
 ### `AS11_X2_Example_1.mxf`
 
@@ -70,3 +73,5 @@ Includes RDD-6 Dolby audio metadata.
 Note: the RDD-6 ANC SDID value is set to 4.
 
 Uses MXF Indexing and Partitioning strategy for **VBE** Essence with a new Partition every 1 minute of Essence.
+
+***
