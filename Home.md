@@ -14,4 +14,4 @@ Some support for the AS-11 rules based Specifications has been added and full su
 
 # MXF Read / Write Implementation
 
-The [bmx library / tools](https://sourceforge.net/p/bmxlib/home/Home/) has been updated to support the AS-11 rules based Specifications. Refer to this for an example implementation as well as tools for reading and writing AS-11 MXF files.
+The [bmx library and some of its tools](https://sourceforge.net/p/bmxlib/home/Home/) have been updated to support the AS-11 rules based Specifications. Refer to this for an example implementation as well as tools for reading and writing AS-11 MXF files.
