@@ -1,0 +1,72 @@
+# AS-11 X2 Example Files
+
+Example files for [AMWA AS-11 X2](http://amwa.tv/projects/AS-11-X2.shtml) are available for [download here](https://myshare.box.com/as11x2examples).
+
+Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X1, AS-11 X3 or AS-11 X4.
+
+
+### `AS11_X2_Example_1.mxf`
+
+Uses Audio Layout Mode 1 (MCA labelling with default layout A)
+* 1st Sound Track: main program stereo (L,R)
+* 2nd Sound Track: main program 5.1 (L,R,C,LFE,Ls,Rs)
+* 3rd Sound Track: music and effects stereo (L,R)
+* 4th Sound Track: music and effects 5.1 (L,C,R,Ls,Rs,LFE)
+
+Note: the channel ordering within the music and effects Tracks follows the convention used in the cinema industry.
+
+Uses MXF Indexing and Partitioning strategy for **CBE** Essence.
+
+***
+
+### `AS11_X2_Example_2.mxf`
+
+Uses Audio Layout Mode 2 (Default Audio Layout A, **without MCA Labeling**)
+* 1st Sound Track: main program stereo (L,R)
+* 2nd Sound Track: main program 5.1 (L,R,C,LFE,Ls,Rs)
+
+Uses MXF Indexing and Partitioning strategy for **CBE** Essence.
+
+***
+
+### `AS11_X2_Example_3.mxf`
+
+Uses Audio Layout Mode 0 (MCA labelling present with **no Default Audio Layout**)
+* 1st Sound Track: main program stereo (R,L)
+* 2nd Sound Track: main program 5.1 (Ls,Rs,C,L,R,LFE)
+
+Note: the non-standard channel ordering is intended to exercise MCA Labeling implementations.
+
+Uses MXF Indexing and Partitioning strategy for **CBE** Essence.
+
+***
+
+### `AS11_X2_Example_10.mxf`
+
+Uses Audio Layout Mode 1 (MCA labelling with default layout A)
+* 1st Sound Track: main program stereo (L,R)
+* 2nd Sound Track: main program 5.1 (L,R,C,LFE,Ls,Rs)
+* 3rd Sound Track: music and effects stereo (L,R)
+* 4th Sound Track: music and effects 5.1 (L,R,C,LFE,Ls,Rs)
+
+Includes RDD-6 Dolby audio metadata.
+
+Note: the RDD-6 ANC SDID value is set to 4.
+
+Uses MXF Indexing and Partitioning strategy for **CBE** Essence.
+
+***
+
+### `AS11_X2_Example_11.mxf`
+
+Uses Audio Layout Mode 1 (MCA labelling with default layout A)
+* 1st Sound Track: main program stereo (L,R)
+* 2nd Sound Track: main program 5.1 (L,R,C,LFE,Ls,Rs)
+* 3rd Sound Track: music and effects stereo (L,R)
+* 4th Sound Track: music and effects 5.1 (L,R,C,LFE,Ls,Rs)
+
+Includes RDD-6 Dolby audio metadata.
+
+Note: the RDD-6 ANC SDID value is set to 4.
+
+Uses MXF Indexing and Partitioning strategy for **VBE** Essence with a new Partition every 1 minute of Essence.
