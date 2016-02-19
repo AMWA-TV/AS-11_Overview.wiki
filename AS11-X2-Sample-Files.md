@@ -8,9 +8,9 @@ Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11
 
 ## Example File Naming
 
-The names of the example files include a short version of the hash for the git commit **of the relevant Specification** that the files exemplify.
+The term "WIP" in a file name is to highlight that the Specification is "Work In Progress" and is therefore subject to change.
 
-The letters "WIP" in a file name is to highlight that the Specification is "Work In Progress" and is therefore subject to change.
+The names of the example files include a short version of the hash for the git commit of the relevant Specification that the file exemplifies. This is in keeping with the idea that the Specification is evolving.
 
 ***
 
