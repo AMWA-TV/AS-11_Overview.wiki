@@ -12,6 +12,13 @@ The term "WIP" in a file name is to highlight that the Specification is "Work In
 
 The names of the example files include a short version of the hash for the git commit of the relevant Specification that the file exemplifies. This is in keeping with the idea that the Specification is evolving.
 
+
+## RegXML Representations of MXF Files
+
+RegXML documents that represent each of the MXF example files are also available via the download link above. 
+
+:information_source: These are not "side car" XML files intended to accompany the MXF files and carry descriptive metadata. They are an XML-based representation of SMPTE Registered Data. RegXML is defined in [SMPTE ST 2001-1](http://ieeexplore.ieee.org/servlet/opac?punumber=7291372). :information_source:
+
 ***
 
 ### `AS11_X2_WIP_c885bcc_Example_1.mxf`
