@@ -17,7 +17,7 @@ The names of the example files include a short version of the hash for the git c
 
 Reg-XML documents that represent each of the MXF example files are also available via the download link above. 
 
-:information_source: _These are not "side car" XML files._ They are automatically generated from the MXF files and contain an XML-based representation of all the Header Metadata inside each MXF file. This XML format is called "Reg-XML" and is defined in [SMPTE ST 2001-1](http://ieeexplore.ieee.org/servlet/opac?punumber=7291372). :information_source:
+:information_source: _These are not "side car" XML files._ They are automatically generated from the MXF files and contain an XML-based representation of all the Header Metadata inside each MXF file. This XML format is called "Reg-XML" and is defined in [SMPTE ST 2001-1](http://dx.doi.org/10.5594/SMPTE.ST2001-1.2013). :information_source:
 
 ***
 
