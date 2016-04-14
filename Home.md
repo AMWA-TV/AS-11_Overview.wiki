@@ -9,7 +9,9 @@ Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11
 
 # Explaining the new AS-11 Specifications
 
-* Refer to the details on the [AMWA AS-11 Website](http://amwa.tv/projects/AS-11.shtml) including [an introduction to the new Rules-based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf) and a [Technical Overview of the AS-11 family of Specifications](http://amwa.tv/downloads/specifications/Technical_Overview_of_AS-11_Specifications.pdf)
+* Refer to the details on the [AMWA AS-11 Website](http://amwa.tv/projects/AS-11.shtml) including:
+  * [an introduction to the new Rules-based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf)
+  * a [Technical Overview of the AS-11 family of Specifications](http://amwa.tv/downloads/specifications/Technical_Overview_of_AS-11_Specifications.pdf)
 
 # Online MXF Inspection Tool
 
