@@ -10,8 +10,10 @@ Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11
 # Explaining the new AS-11 Specifications
 
 * Refer to the details on the [AMWA AS-11 Website](http://amwa.tv/projects/AS-11.shtml) including:
-  * [an introduction to the new Rules-based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf)
-  * a [Technical Overview of the AS-11 family of Specifications](http://amwa.tv/downloads/specifications/Technical_Overview_of_AS-11_Specifications.pdf)
+  * [Introduction to the new Rules-based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf)
+  * [Technical Overview of the AS-11 family of Specifications](http://amwa.tv/downloads/specifications/Technical_Overview_of_AS-11_Specifications.pdf)
+* [Watch this AMWA AS-11 Webinar](https://youtu.be/yQrG4fhkJNM) from 6 April 2016: "Introducing the New Rules-Based Specifications"
+* [Sign-up for the next AMWA AS-11 Webinar](https://bbcrd.webex.com/bbcrd/onstage/g.php?MTID=e533d0555b08bfda870af254b58e4b07b) on 13 May 2016 at 1630 London Time (GMT +1)
 
 # Online MXF Inspection Tool
 
@@ -22,3 +24,11 @@ Some support for the AS-11 rules based Specifications has been added and full su
 # MXF Read / Write Implementation
 
 The [bmx library and some of its tools](https://sourceforge.net/p/bmxlib/home/Home/) have been updated to support the AS-11 rules based Specifications. Refer to this for an example implementation as well as tools for reading and writing AS-11 MXF files.
+
+# Getting in touch
+
+If you discover a technical issue with an AS-11 Specification please add an [Issue](https://github.com/AMWA-TV/AS-11_Overview/issues)
+
+If you have feedback on AS-11 X1 (DPP UHD), its sample files and related activities please [email the DPP](mailto:techfeedback@digitalproductionpartnership.co.uk)
+
+If you're an AMWA member you can provide feedback and queries about AS-11 on the "AS-11 Family" Basecamp group (ask [Barbara Main](mailto:barbara.main@amwa.tv) for access)
