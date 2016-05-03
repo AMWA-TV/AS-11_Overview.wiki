@@ -4,6 +4,9 @@
 
 :arrow_down: Example files for [AMWA AS-11 X2](http://amwa.tv/projects/AS-11-X2.shtml) are available for [download here](https://myshare.box.com/as11x2examples).
 
+:bangbang: These example files contain an incorrect Descriptive Scheme Label UL. :bangbang:  
+They contain the UL `urn:smpte:ul:060e2b34.04010101.0d010401.04010100` whereas the correct UL is `urn:smpte:ul:060e2b34.0401010c.0d010401.04010100` (the eighth byte is different)
+
 Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X1, AS-11 X3 or AS-11 X4.
 
 ## Example File Naming
