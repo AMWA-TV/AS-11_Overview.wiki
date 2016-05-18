@@ -7,6 +7,9 @@
 :bangbang: These example files contain an incorrect Descriptive Scheme Label UL. :bangbang:  
 They contain the UL `urn:smpte:ul:060e2b34.04010101.0d010401.04010100` whereas the correct UL is `urn:smpte:ul:060e2b34.0401010c.0d010401.04010100` (the eighth byte is different).
 
+:bangbang: These example files have the `RFC5646SpokenLanguage` property in the wrong place in the MCA Labeling SubDescriptors :bangbang:  
+They have the `RFC5646SpokenLanguage` property in the `GroupOfSoundfieldGroupsLabelSubDescriptor` but it must be in the `SoundfieldGroupLabelSubDescriptor`
+
 Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X1, AS-11 X3 or AS-11 X4.
 
 ## Example File Naming
