@@ -10,7 +10,7 @@ Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11
 
 # Explaining the new AS-11 Specifications
 
-* [Watch this AMWA AS-11 Webinar](https://youtu.be/yQrG4fhkJNM) from 6 April 2016: "Introducing the New Rules-Based Specifications"
+* [Watch this AMWA AS-11 Webinar](https://youtu.be/B8i2m846Aag) from 13 May 2016: "Introducing the New Rules-Based Specifications"
 * [Read this BBC R&D Blog Post](http://www.bbc.co.uk/rd/blog/2016-05-advancing-file-based-delivery-uhd-north-america-and-beyond): "Advancing File Based Delivery: UHD, North America & Beyond"
 * Refer to the details on the [AMWA AS-11 Website](http://amwa.tv/projects/AS-11.shtml) including:
   * [Introduction to the new rules based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf)
