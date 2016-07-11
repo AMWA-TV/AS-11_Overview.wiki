@@ -19,9 +19,7 @@ Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11
 
 # Online MXF Inspection Tool
 
-:star: Updated & new link :star: An [experimental online tool](https://vm-1462-user.virt.ch.bbc.co.uk/pages/regxmldump_as11.html) has been made available which will instantly convert all the Header Metadata details in an MXF file on your machine to XML (no need to upload the entire MXF file). If the MXF file is an AMWA AS-11 file (either original or new AS-11 Specification) then the "interesting" file details are shown in a "friendly" form alongside the XML.
-
-Some support for the AS-11 rules based Specifications has been added and full support will be available soon.
+:star: **_Updated tool & new link_** :star: An [experimental online tool](https://vm-1462-user.virt.ch.bbc.co.uk/pages/regxmldump_as11.html) has been made available which will instantly convert all the Header Metadata details in an MXF file on your machine to XML (no need to upload the entire MXF file). If the MXF file is an AMWA AS-11 file (either original or new AS-11 Specification) then the "interesting" file details are shown in a "friendly" format alongside the XML.
 
 # MXF Read / Write Implementation
 
