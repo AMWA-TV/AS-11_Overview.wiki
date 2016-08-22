@@ -74,7 +74,7 @@ _SHA1: 57b4d0c523a16c19d35510efb7beca5e13696787_
 
 This is almost identical to AS11_X8_WIP_d1d40cf_Example_7.mxf. It contains identical essence.
 
-However, the file playout duration (Material Package duration) is only 447 frames rather than 508 frames (so 61 frames shorter). This is because the Material Package begins 31 frames later and ends 30 frames earlier. The content to be played out requires one frame of pre-charge and one frame of rollout &ndash; so, there are 59 frames stored in the MXF file which do not need to be referred to in order to play back the entire Material Package. The MXF file could be adjusted to remove these additional 59 frames. Indeed, some of these frames would _need_ to be removed from the beginning of the file for it to be acceptable to some XDCAM hardware players.
+However, the file playout duration (Material Package duration) is only 447 frames rather than 508 frames (so 61 frames shorter). This is because the Material Package begins 31 frames later and ends 30 frames earlier. The content to be played out requires one frame of pre-charge and one frame of rollout &ndash; so, there are 59 frames stored in the MXF file which do not need to be referred to in order to play back the entire Material Package (it seems slightly unclear whether these should all be counted as part of the pre-charge and rollout for the Picture Track or not). The MXF file could be adjusted to remove these additional 59 frames. Indeed, some of these frames would _need_ to be removed from the beginning of the file for it to be acceptable to some XDCAM hardware players.
 
 If played correctly:
 * the file has a duration of 447 frames (00:00:14;27)
