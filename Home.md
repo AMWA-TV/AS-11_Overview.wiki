@@ -1,6 +1,6 @@
 # Details of AS-11 Specifications
 
-For full details of all of the AMWA AS-11 Specifications refer to the [AS-11 page on the AMWA website](amwa.tv/projects/AS-11.shtml)
+For full details of all AMWA AS-11 Specifications refer to the [AS-11 page on the AMWA website](amwa.tv/projects/AS-11.shtml)
 
 # Explaining the new AS-11 Specifications
 
