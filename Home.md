@@ -1,3 +1,19 @@
+# Details of AS-11 Specifications
+
+For full details of all of the AMWA AS-11 Specifications refer to the [AS-11 page on the AMWA website](amwa.tv/projects/AS-11.shtml)
+
+# Explaining the new AS-11 Specifications
+
+* [YouTube: Watch this AMWA AS-11 Webinar](https://youtu.be/B8i2m846Aag) from 13 May 2016: "Introducing the New Rules-Based Specifications"
+* [Read this BBC R&D Blog Post](http://www.bbc.co.uk/rd/blog/2016-05-advancing-file-based-delivery-uhd-north-america-and-beyond): "Advancing File Based Delivery: UHD, North America & Beyond"
+* Refer to the details on the [AMWA AS-11 Website](http://amwa.tv/projects/AS-11.shtml) including:
+  * [Introduction to the new rules based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf)
+  * [Technical Overview of the AS-11 family of Specifications](http://amwa.tv/downloads/specifications/Technical_Overview_of_AS-11_Specifications.pdf)
+
+# AS-11 Specification Issues
+
+See the [Issue Tracker](https://github.com/AMWA-TV/AS-11_Overview/issues) &ndash; this covers all AS-11 Specifications.
+
 # Sample MXF Files
 
 Sample files that exemplify the AS-11 rules based Specifications:
@@ -8,14 +24,6 @@ Sample files that exemplify the AS-11 rules based Specifications:
 * [AS-11 X8](as11-x8-sample-files)
 
 Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X1 & AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X3 or AS-11 X4.
-
-# Explaining the new AS-11 Specifications
-
-* [YouTube: Watch this AMWA AS-11 Webinar](https://youtu.be/B8i2m846Aag) from 13 May 2016: "Introducing the New Rules-Based Specifications"
-* [Read this BBC R&D Blog Post](http://www.bbc.co.uk/rd/blog/2016-05-advancing-file-based-delivery-uhd-north-america-and-beyond): "Advancing File Based Delivery: UHD, North America & Beyond"
-* Refer to the details on the [AMWA AS-11 Website](http://amwa.tv/projects/AS-11.shtml) including:
-  * [Introduction to the new rules based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf)
-  * [Technical Overview of the AS-11 family of Specifications](http://amwa.tv/downloads/specifications/Technical_Overview_of_AS-11_Specifications.pdf)
 
 # Online MXF Inspection Tool
 
