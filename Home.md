@@ -23,7 +23,7 @@ Sample files that exemplify the AS-11 rules based Specifications:
 * [AS-11 X7](as11-x7-sample-files)
 * [AS-11 X8](as11-x8-sample-files)
 
-Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X1 & AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X3 or AS-11 X4.
+Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X1 & AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X3 or AS-11 X4 or AS-11 X9.
 
 # Online MXF Inspection Tool
 
