@@ -7,7 +7,7 @@ For full details of all AMWA AS-11 Specifications refer to the [AS-11 page on th
 * [YouTube: Watch this AMWA AS-11 Webinar](https://youtu.be/B8i2m846Aag) from 13 May 2016: "Introducing the New Rules-Based Specifications"
 * [Read this BBC R&D Blog Post](http://www.bbc.co.uk/rd/blog/2016-05-advancing-file-based-delivery-uhd-north-america-and-beyond): "Advancing File Based Delivery: UHD, North America & Beyond"
 * Refer to the details on the [AMWA AS-11 Website](http://amwa.tv/projects/AS-11.shtml) including:
-  * [Introduction to the new rules based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf)
+  * [Introduction to the new Rules-based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf)
   * [Technical Overview of the AS-11 family of Specifications](http://amwa.tv/downloads/specifications/Technical_Overview_of_AS-11_Specifications.pdf)
 * _[Advanced / In depth]_ [Read this BBC R&D White Paper](http://www.bbc.co.uk/rd/publications/whitepaper319) on "Rules-Based Specifications: Modelling and Processing"
 
@@ -17,14 +17,14 @@ See the [Issue Tracker](https://github.com/AMWA-TV/AS-11_Overview/issues) &ndash
 
 # Sample MXF Files
 
-Sample files that exemplify the AS-11 rules based Specifications:
+Sample files that exemplify the AS-11 Rules-based Specifications:
 
 * [AS-11 X1 (from the DPP website)](https://www.digitalproductionpartnership.co.uk/what-we-do/dpp-workstreams/tech-specs-implementation/sample-files-plugfests/). Also provides details of DPP PlugFests. These sample files and PlugFests are open to all: no need to be a DPP member.
 * [AS-11 X2](as11-x2-sample-files)
 * [AS-11 X7](as11-x7-sample-files)
 * [AS-11 X8](as11-x8-sample-files)
 
-Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X1 & AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X3 or AS-11 X4 or AS-11 X9.
+Some other AMWA AS-11 Rules-based Specifications have a lot in common with AS-11 X1 & AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X3 or AS-11 X4 or AS-11 X9.
 
 # Online MXF Inspection Tool
 
@@ -32,7 +32,7 @@ Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11
 
 # MXF Read / Write Implementation
 
-The [bmx library and some of its tools](https://sourceforge.net/p/bmxlib/home/Home/) have been updated to support the AS-11 rules based Specifications. Refer to this for an example implementation as well as tools for reading and writing AS-11 MXF files.
+The [bmx library and some of its tools](https://sourceforge.net/p/bmxlib/home/Home/) have been updated to support the AS-11 Rules-based Specifications. Refer to this for an example implementation as well as tools for reading and writing AS-11 MXF files.
 
 # Getting in touch
 
