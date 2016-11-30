@@ -9,6 +9,7 @@ For full details of all AMWA AS-11 Specifications refer to the [AS-11 page on th
 * Refer to the details on the [AMWA AS-11 Website](http://amwa.tv/projects/AS-11.shtml) including:
   * [Introduction to the new rules based approach](http://amwa.tv/downloads/specifications/New_Approach_to_Specification_Design_and_Publication.pdf)
   * [Technical Overview of the AS-11 family of Specifications](http://amwa.tv/downloads/specifications/Technical_Overview_of_AS-11_Specifications.pdf)
+* _[Advanced / In depth]_ [Read this BBC R&D White Paper](http://www.bbc.co.uk/rd/publications/whitepaper319) on "Rules-Based Specifications: Modelling and Processing"
 
 # AS-11 Specification Issues
 
