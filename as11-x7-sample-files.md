@@ -1,6 +1,6 @@
 # AS-11 X7 Example Files
 
-:warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of one particular revision of the Work In Progress AS-11 X7 Specification** :warning:
+:warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of the AS-11 X7 Specification** :warning:
 
 :arrow_down: Example files for [AMWA AS-11 X7](http://amwa.tv/projects/AS-11-X7.shtml) are available for [**download here**](https://myshare.box.com/v/as11x7examples). :arrow_down: 
 
