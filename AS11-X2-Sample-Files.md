@@ -2,29 +2,27 @@
 
 :warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of one particular revision of the Work In Progress AS-11 X2 Specification** :warning:
 
-:arrow_down: Example files for [AMWA AS-11 X2](http://amwa.tv/projects/AS-11-X2.shtml) are available for [download here](https://myshare.box.com/as11x2examples). :arrow_down: 
+:arrow_down: Example files for [AMWA AS-11 X2](http://amwa.tv/projects/AS-11-X2.shtml) are available for [**download here**](https://myshare.box.com/as11x2examples). :arrow_down: 
 
 Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X1, AS-11 X3 or AS-11 X4.
 
 ## Example File Naming
 
-The term "WIP" in a file name is to highlight that the Specification is "Work In Progress" and is therefore subject to change.
-
-The names of the example files include a short version of the hash for the git commit of the relevant Specification that the file exemplifies. This is in keeping with the idea that the Specification is evolving.
-
+The names of the example files include the "release" version number of the relevant Specification that the file exemplifies (as well as a short version of the hash for the associated git commit).
 
 ## Reg-XML Representations of MXF Files
 
 Reg-XML documents that represent each of the MXF example files are also available via the download link above. 
 
-:information_source: _These are not "side car" XML files._ They are automatically generated from the MXF files and contain an XML-based representation of all the Header Metadata inside each MXF file. This XML format is called "Reg-XML" and is defined in [SMPTE ST 2001-1](http://dx.doi.org/10.5594/SMPTE.ST2001-1.2013). :information_source:
+:information_source: _These are not "side car" XML files._ They are automatically generated from the MXF files and contain an XML-based representation of all the Header Metadata inside each MXF file. This XML format is called "Reg-XML" and is defined in [SMPTE ST 2001-1](https://doi.org/10.5594/SMPTE.SMPTEST2001-1.2015). :information_source:
 
 ***
 
-### `AS11_X2_WIP_c27ba70_Example_1.mxf`
+### `AS11_X2_v1.1.0_0e12e32_Example_1.mxf`
 
-MD5: cbb3bcfe65f47ee909dbee4305671188  
-SHA1: 8cdd740fd778d6e5f0cc7c25d3aeb21005c521c5
+:new: Example file updated on 1 Feb 2017 :new:
+
+MD5: bf66262ef63f51e542f3c60a99426a21 
 
 Uses Audio Layout Mode 1 (MCA labelling with Default Audio Layout A)
 * 1st Sound Track: main program stereo (L,R)
@@ -38,10 +36,11 @@ Uses MXF Indexing and Partitioning strategy for **CBE** Essence.
 
 ***
 
-### `AS11_X2_WIP_c27ba70_Example_2.mxf`
+### `AS11_X2_v1.1.0_0e12e32_Example_2.mxf`
 
-MD5: 953b041b214c3a4d1f08fa7f77633049  
-SHA1: 26c70a25a8ebf038245f38e3adda636b395422d7  
+:new: Example file updated on 1 Feb 2017 :new:
+
+MD5: db82c7563b1684f8ea7a83547ec37f6f 
 
 Uses Audio Layout Mode 2 (Default Audio Layout A, **without MCA Labeling**)
 * 1st Sound Track: main program stereo (L,R)
@@ -51,10 +50,11 @@ Uses MXF Indexing and Partitioning strategy for **CBE** Essence.
 
 ***
 
-### `AS11_X2_WIP_c27ba70_Example_3.mxf`
+### `AS11_X2_v1.1.0_0e12e32_Example_3.mxf`
 
-MD5: 2d799a7f5bac91534e785a7337595344  
-SHA1: 19be7564956580e4421a8a4bb9c53ae7a9529f57  
+:new: Example file updated on 1 Feb 2017 :new:
+
+MD5: 37c2ed96728f199a06aefb9b5b01226c 
 
 Uses Audio Layout Mode 0 (MCA labelling present with **no Default Audio Layout**)
 * 1st Sound Track: main program stereo (R,L)
@@ -68,10 +68,11 @@ Uses MXF Indexing and Partitioning strategy for **CBE** Essence.
 
 ***
 
-### `AS11_X2_WIP_c27ba70_Example_10.mxf`
+### `AS11_X2_v1.1.0_0e12e32_Example_10.mxf`
 
-MD5: 38801e28144fe9f2797cc83a3ab13a92  
-SHA1: 5d4f848c6b252f04ac742c8b02768ac13418010d  
+:new: Example file updated on 1 Feb 2017 :new:
+
+MD5: e0a6c75d020744848fe617dc1e31725d 
 
 Uses Audio Layout Mode 1 (MCA labelling with default layout A)
 * 1st Sound Track: main program stereo (L,R)
@@ -87,10 +88,11 @@ Uses MXF Indexing and Partitioning strategy for **CBE** Essence.
 
 ***
 
-### `AS11_X2_WIP_c27ba70_Example_11.mxf`
+### `AS11_X2_v1.1.0_0e12e32_Example_11.mxf`
 
-MD5: 51bc1406d461f52e14948ceb0b1c56b7  
-SHA1: 41612f3d8f783ea3715c71c58f6cc9139df2fcf3  
+:new: Example file updated on 1 Feb 2017 :new:
+
+MD5: 22f4b68aa14073a6ebd0d2ca5bcf2ced 
 
 Uses Audio Layout Mode 1 (MCA labelling with default layout A)
 * 1st Sound Track: main program stereo (L,R)
