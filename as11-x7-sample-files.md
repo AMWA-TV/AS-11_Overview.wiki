@@ -18,6 +18,11 @@ Reg-XML documents that represent each of the MXF example files are also availabl
 
 ### `AS11_X7_v1.0.0_ca8ded1_Example_1.mxf`
 
+:new: Example file updated on 1 Feb 2017 :new:
+
+MD5: 1e1b8027550501e986471870c655cfd8  
+SHA1: 855fc2c9739da1add20dd1dd742ddc7a792c706a  
+
 This sample file has been produced by simply re-wrapping the AS-11 UK DPP SD sample file called "AS11_DPP_SD_EXAMPLE_1.mxf"
 
 ***
