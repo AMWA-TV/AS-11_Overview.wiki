@@ -1,6 +1,6 @@
 # AS-11 X2 Example Files
 
-:warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of one particular revision of the Work In Progress AS-11 X2 Specification** :warning:
+:warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of the AS-11 X2 Specification** :warning:
 
 :arrow_down: Example files for [AMWA AS-11 X2](http://amwa.tv/projects/AS-11-X2.shtml) are available for [**download here**](https://myshare.box.com/as11x2examples). :arrow_down: 
 
