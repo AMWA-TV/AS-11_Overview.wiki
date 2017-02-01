@@ -1,4 +1,4 @@
-# AS-11 X7 Work In Progress (WIP) Example Files
+# AS-11 X7 Example Files
 
 :warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of one particular revision of the Work In Progress AS-11 X7 Specification** :warning:
 
