@@ -45,4 +45,4 @@ If you discover a technical issue with an AS-11 Specification please add an [Iss
 
 If you have feedback on AS-11 X1 (DPP UHD), its sample files and related activities please [email the DPP](mailto:techfeedback@digitalproductionpartnership.co.uk).
 
-If you're an AMWA member you can provide feedback and queries about AS-11 in the relevant AS-11 Basecamp group.
+If you're an AMWA member you can provide feedback and queries about AS-11 in the [AS-11 Family Basecamp group](https://basecamp.com/1791706/projects/11799286).
