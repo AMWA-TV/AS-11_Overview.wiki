@@ -2,7 +2,7 @@
 
 :warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of the AS-11 X2 Specification** :warning:
 
-:arrow_down: Example files for [AMWA AS-11 X2](http://amwa.tv/projects/AS-11-X2.shtml) are available for [**download here**](https://myshare.box.com/as11x2examples). :arrow_down: 
+:arrow_down: Example files for [AMWA AS-11 X2](https://amwa.tv/projects/AS-11-X2.shtml) are available for [**download here**](https://myshare.box.com/as11x2examples). :arrow_down: 
 
 Some other AMWA AS-11 rules based Specifications have a lot in common with AS-11 X2, so these files might be of use to developers working with, for instance, AS-11 X1, AS-11 X3 or AS-11 X4.
 
