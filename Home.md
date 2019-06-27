@@ -1,14 +1,13 @@
-# Details of AS-11 Specifications
+# Overview of AS-11 Specifications
 
-For full details of all AMWA AS-11 Specifications refer to the [AS-11 page on the AMWA website](https://amwa.tv/projects/AS-11.shtml)
+For an overview of AMWA AS-11 Specifications refer to the [AS-11 page on the AMWA website](https://www.amwa.tv/as-11)
 
 # Explaining the new AS-11 Specifications
 
 * [YouTube: Watch this AMWA AS-11 Webinar](https://youtu.be/B8i2m846Aag) from 13 May 2016: "Introducing the New Rules-Based Specifications"
 * [Read this BBC R&D Blog Post](http://www.bbc.co.uk/rd/blog/2016-05-advancing-file-based-delivery-uhd-north-america-and-beyond): "Advancing File Based Delivery: UHD, North America & Beyond"
-* Refer to the details on the [AMWA AS-11 Website](https://amwa.tv/projects/AS-11.shtml) including:
-  * Introduction to the new Rules-based approach [(download)](docs/New_Approach_to_Specification_Design_and_Publication.pdf)
-  * Technical Overview of the AS-11 family of Specifications [(download)](docs/Technical_Overview_of_AS-11_Specifications.pdf)
+* Introduction to the new Rules-based approach [(download)](docs/New_Approach_to_Specification_Design_and_Publication.pdf)
+* Technical Overview of the AS-11 family of Specifications [(download)](docs/Technical_Overview_of_AS-11_Specifications.pdf)
 * _[Advanced / In depth]_ [Read this BBC R&D White Paper](http://www.bbc.co.uk/rd/publications/whitepaper319) on "Rules-Based Specifications: Modelling and Processing"
 
 # AS-11 Specification Issues
