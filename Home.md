@@ -34,10 +34,6 @@ Some other AMWA AS-11 Rules-based Specifications have a lot in common with AS-11
 
 The [bmx library and some of its tools](https://sourceforge.net/p/bmxlib/home/Home/) have been updated to support the AS-11 Rules-based Specifications. Refer to this for an example implementation as well as tools for reading and writing AS-11 MXF files.
 
-# DPP Metadata Application for AS-11 UK DPP SD/HD
-
-A [downloadable application](https://www.digitalproductionpartnership.co.uk/what-we-do/metadata-application/) which provides a user interface to allow entry of programme editorial metadata which is used to re-wrap an input media file to generate an AS-11 UK DPP SD or HD file.
-
 # Getting in touch
 
 If you discover a technical issue with an AS-11 Specification please add an [Issue](https://github.com/AMWA-TV/AS-11_Overview/issues).
