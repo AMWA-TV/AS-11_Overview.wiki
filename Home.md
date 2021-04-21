@@ -19,7 +19,7 @@ See the [Issue Tracker](https://github.com/AMWA-TV/AS-11_Overview/issues) &ndash
 Sample files that exemplify the AS-11 Rules-based Specifications:
 
 * [AS-11 UK DPP SD and HD](https://www.dropbox.com/sh/ykmu7lr1j41c4g4/AADeJfVMPfpMBapbUWrmO_08a?dl=0)
-* [AS-11 X1 (from the DPP website)](https://www.digitalproductionpartnership.co.uk/what-were-working-on/tech-specs-implementation/sample-files-plugfests/). Also provides details of DPP PlugFests. These sample files are available to all: no need to be a DPP member.
+* [AS-11 X1](https://www.dropbox.com/sh/ifq3qa7efkxfd0y/AABP5ldu_ETaZ7ueR0bypsxxa?dl=0)
 * [AS-11 X2](as11-x2-sample-files)
 * [AS-11 X7](as11-x7-sample-files)
 * [AS-11 X8](as11-x8-sample-files)
