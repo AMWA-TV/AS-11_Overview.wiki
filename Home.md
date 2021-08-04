@@ -38,6 +38,4 @@ The [bmx library and some of its tools](https://sourceforge.net/p/bmxlib/home/Ho
 
 If you discover a technical issue with an AS-11 Specification please add an [Issue](https://github.com/AMWA-TV/AS-11_Overview/issues).
 
-If you have feedback on AS-11 X1 (DPP UHD), its sample files and related activities please [email the DPP](mailto:techfeedback@digitalproductionpartnership.co.uk).
-
 If you're an AMWA member you can provide feedback and queries about AS-11 in the [AS-11 Family Basecamp group](https://basecamp.com/1791706/projects/11799286).
