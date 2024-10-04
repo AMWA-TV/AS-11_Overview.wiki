@@ -18,7 +18,7 @@ See the [Issue Tracker](https://github.com/AMWA-TV/AS-11_Overview/issues) &ndash
 
 Sample files that exemplify the AS-11 Rules-based Specifications:
 
-* [AS-11 UK DPP SD and HD](https://www.dropbox.com/sh/ykmu7lr1j41c4g4/AADeJfVMPfpMBapbUWrmO_08a?dl=0)
+* [AS-11 UK DPP SD and HD](https://www.dropbox.com/sh/czutu7ntwvg7t6i/AADIvx8VCE5C6n_v9GZrhcpxa?st=4kttsiyc&dl=0)
 * [AS-11 X1](https://www.dropbox.com/sh/ifq3qa7efkxfd0y/AABP5ldu_ETaZ7ueR0bypsxxa?dl=0)
 * [AS-11 X2](as11-x2-sample-files)
 * [AS-11 X7](as11-x7-sample-files)
@@ -32,10 +32,8 @@ Some other AMWA AS-11 Rules-based Specifications have a lot in common with AS-11
 
 # MXF Read / Write Implementation
 
-The [bmx library and some of its tools](https://sourceforge.net/p/bmxlib/home/Home/) have been updated to support the AS-11 Rules-based Specifications. Refer to this for an example implementation as well as tools for reading and writing AS-11 MXF files.
+The [bmx library and some of its tools](https://github.com/bbc/bmx) have been updated to support the AS-11 Rules-based Specifications. Refer to this for an example implementation as well as tools for reading and writing AS-11 MXF files.
 
 # Getting in touch
 
-If you discover a technical issue with an AS-11 Specification please add an [Issue](https://github.com/AMWA-TV/AS-11_Overview/issues).
-
-If you're an AMWA member you can provide feedback and queries about AS-11 in the [AS-11 Family Basecamp group](https://basecamp.com/1791706/projects/11799286).
+If you discover a technical issue with an AS-11 Specification or this wiki please add an [Issue](https://github.com/AMWA-TV/AS-11_Overview/issues).

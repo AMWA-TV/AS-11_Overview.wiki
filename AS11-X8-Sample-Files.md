@@ -2,11 +2,11 @@
 
 :warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of one particular revision of the Work In Progress AS-11 X8 Specification** :warning:
 
-:arrow_down: Example files for [AMWA AS-11 X8](https://amwa.tv/projects/AS-11-X8.shtml) are available for [**download here**](https://www.dropbox.com/sh/jl568xdm9mc2rpj/AAD9N02NMYgTvcAZzNE9MsRGa?dl=0&lst=). :arrow_down:
+:arrow_down: Example files for [AMWA AS-11 X8](https://amwa-tv.github.io/AS-11_X8/AMWA_AS_11_X8.html) are available for [**download here**](https://www.dropbox.com/sh/lpoetuui8u2582d/AAAuFlQhb_NoT6QVAVdwX7Fja?st=g5nlhg9s&dl=0). :arrow_down:
 
 ## AS-11 X8 Specification
 
-Refer to the [AMWA AS-11 X8 website](https://amwa.tv/projects/AS-11-X8.shtml) for full details of the AS-11 X8 Specification.  
+Refer to the [AMWA AS-11 X8 website](https://amwa-tv.github.io/AS-11_X8/AMWA_AS_11_X8.html) for full details of the AS-11 X8 Specification.  
 
 ## Example File Naming
 

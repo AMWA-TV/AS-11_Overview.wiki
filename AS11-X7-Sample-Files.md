@@ -2,7 +2,7 @@
 
 :warning: **These are NOT reference files &ndash; they are simply _examples_ of one implementation of the AS-11 X7 Specification** :warning:
 
-:arrow_down: Example files for [AMWA AS-11 X7](https://amwa.tv/projects/AS-11-X7.shtml) are available for [**download here**](https://www.dropbox.com/sh/oell8tv75qp00qy/AAAWB5-HNhdQsEUaoKOBDQzIa?dl=0&lst=). :arrow_down: 
+:arrow_down: Example files for [AMWA AS-11 X7](https://amwa-tv.github.io/AS-11_X7/AMWA_AS_11_X7.html) are available for [**download here**](https://www.dropbox.com/sh/zxjadncqvo90ges/AADuZNIWQtC7yZ4AkrDB7lJVa?st=kuqwtl3l&dl=0). :arrow_down: 
 
 ## Example File Naming
 
