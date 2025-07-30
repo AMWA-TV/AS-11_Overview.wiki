@@ -1,3 +1,8 @@
+> [!WARNING]
+> **The Online MXF Inspection Tool will not be available after the end of September 2025**
+>
+> [See below for more details](#online-mxf-inspection-tool)
+
 # Overview of AS-11 Specifications
 
 For an overview of AMWA AS-11 Specifications refer to the [AS-11 page on the AMWA website](https://www.amwa.tv/as-11)
@@ -28,7 +33,16 @@ Some other AMWA AS-11 Rules-based Specifications have a lot in common with AS-11
 
 # Online MXF Inspection Tool
 
-:star: **_Updated tool & new link_**:star: _(updated again 20 Oct 2016; link updated 22 June 2017)_ An [experimental online tool](https://as11.virt.ch.bbc.co.uk/) has been made available which will instantly convert all the Header Metadata details in an MXF file on your machine to XML (no need to upload the entire MXF file). If the MXF file is an AMWA AS-11 file (either original or new AS-11 Specification) then the "interesting" file details are shown in a "friendly" format alongside the XML.
+> [!WARNING]
+> **The Online MXF Inspection Tool will not be available after the end of September 2025**
+
+An [experimental online tool](https://as11.virt.ch.bbc.co.uk/) has been made available which will instantly convert all the Header Metadata details in an MXF file on your machine to XML (no need to upload the entire MXF file). If the MXF file is an AMWA AS-11 file (either original or new AS-11 Specification) then the "interesting" file details are shown in a "friendly" format alongside the XML.
+
+Alternative tools:
+* A [similar web tool is available on the SMPTE Metadata Registers website](https://registry.smpte-ra.org/apps/regxmldump/view/published/). This version does not have a "friendly" metadata view for AS-11 files.
+* [Download the latest release of bmx](https://github.com/bbc/bmx/releases) and use the mxf2raw application. For example, in a Command Prompt or Terminal run `mxf2raw --as11 my_as11_file.mxf`
+* MediaInfo is an open source tool that can extract AS-11 metadata and can be [downloaded](https://mediaarea.net/en/MediaInfo) or [run in the browser](https://mediaarea.net/MediaInfoOnline)
+* Many other tools (including commercial media player and editing tools) can extract AS-11 metadata
 
 # MXF Read / Write Implementation
 
