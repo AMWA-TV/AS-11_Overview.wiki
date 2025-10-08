@@ -1,5 +1,5 @@
 > [!WARNING]
-> **The Online MXF Inspection Tool will not be available after the end of September 2025**
+> **The Online MXF Inspection Tool is no longer available**
 >
 > [See below for more details](#online-mxf-inspection-tool)
 
@@ -33,10 +33,7 @@ Some other AMWA AS-11 Rules-based Specifications have a lot in common with AS-11
 
 # Online MXF Inspection Tool
 
-> [!WARNING]
-> **The Online MXF Inspection Tool will not be available after the end of September 2025**
-
-An [experimental online tool](https://as11.virt.ch.bbc.co.uk/) has been made available which will instantly convert all the Header Metadata details in an MXF file on your machine to XML (no need to upload the entire MXF file). If the MXF file is an AMWA AS-11 file (either original or new AS-11 Specification) then the "interesting" file details are shown in a "friendly" format alongside the XML.
+An experimental online tool was made available which instantly converted all the Header Metadata details in an MXF file to XML with a "friendly" AS-11 view. The tool was hosted at https://as11.virt.ch.bbc.co.uk/ and was decommissioned in October 2025 (that URL now redirects to this page).
 
 Alternative tools:
 * A [similar web tool is available on the SMPTE Metadata Registers website](https://registry.smpte-ra.org/apps/regxmldump/view/published/). This version does not have a "friendly" metadata view for AS-11 files.
